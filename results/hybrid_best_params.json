@@ -1,0 +1,10 @@
+{
+  "hybrid": {
+    "fast": 50,
+    "slow": 150,
+    "rsi_window": 10,
+    "rsi_entry": 40.0,
+    "rsi_exit": 70.0,
+    "stop_atr": 3.0
+  }
+}
